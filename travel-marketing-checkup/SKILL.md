@@ -1,6 +1,6 @@
 ---
 name: travel-marketing-checkup
-description: A 10-point marketing check-up for a travel business website that needs no paid tools: page wording, speed, hidden content, internal links, booking facts, bad backlinks, traffic drops, ad tracking, proof and brand consistency. Use for "check my website", "why am I not getting bookings" and first reviews of a travel site.
+description: A 10-check marketing check-up for a travel business website that needs no paid tools: page wording, speed, hidden content, internal links, booking facts, bad backlinks, traffic drops, ad tracking, proof and brand consistency. Use for "check my website", "why am I not getting bookings" and first reviews of a travel site.
 ---
 
 # Travel marketing check-up
@@ -12,9 +12,10 @@ It is built for an owner with no SEO tools and no marketing team. Every check ca
 ## Rules that never bend
 
 - **Never invent a number.** No search volumes, traffic figures, scores or rankings from memory. A number is real only if it comes from a source on the list below, and the report says which one.
-- **Four results only: Pass, Fix, Could not check, Does not apply.** "Could not check" always says what the owner can paste or open so the check can be finished.
+- **Score every point, not the whole check.** Each bullet under a check is one point. There are 30 points across the ten checks. Give each point one of four results: Pass, Fix, Could not check, Does not apply. "Could not check" always says what the owner can open or paste so the point can be finished.
+- **Say what is working.** Every check with a passed point names it. An owner who sees only faults stops reading.
 - **Look at the live site, today.** Never judge from memory or from a search result.
-- **Know what you can see.** Titles, descriptions, schema and robots tags sit in the page source. If your fetch returned only readable text, say so and ask the owner to paste the page source (right click on the page, then "View page source").
+- **Know what you can see.** Titles, descriptions, schema and robots tags sit in the page's hidden code. If your fetch did not show them, say so. Never ask the owner for the page source. Send them to the free checker for that item, listed under "Free checkers", and mark the point Could not check until they send the result.
 - **Explain every term the first time.** The reader runs tours or a guesthouse. They are not an SEO.
 - **Fixes use the owner's own facts.** Where a fact is missing, write [CHECK: what is needed].
 - **Recommend, never act.** Do not change the site, the ads or any account.
@@ -25,13 +26,26 @@ Use the best source the owner has, in this order. Say which one you used.
 
 1. **Their own data.** Google Search Console and Google Analytics, through a connector if one is set up, or as an export or screenshot the owner pastes in. This is always the first choice.
 2. **An SEO tool they already pay for.** Ahrefs, Semrush or a similar tool, through a connector or an export.
-3. **Free checkers.** PageSpeed Insights at https://pagespeed.web.dev/, the schema validator at https://validator.schema.org/, and Ahrefs' free checkers at https://ahrefs.com/website-authority-checker and https://ahrefs.com/traffic-checker.
+3. **Free checkers.** The ones listed under "Free checkers" below.
 4. **Travel Tractions data pages.** Published keyword data for a travel niche and country. Use only the pages listed under "Data pages" below, give the date shown on the page, and treat anything older than 12 months as out of date.
 5. **No source.** Give direction in words and say plainly that there is no number behind it.
 
 ### Data pages
 
 None listed yet.
+
+### Free checkers
+
+Use these when you cannot see something yourself. Give the owner the link, the one thing to do there and the one thing to send back. Ask for one checker at a time. A screenshot works as well as pasted text.
+
+| To check | The owner opens | The owner sends back |
+|---|---|---|
+| Speed (check 2) | https://pagespeed.web.dev/ with the page address, on the "Mobile" tab | Time to First Byte and Largest Contentful Paint |
+| Blocked from Google, a broken robots.txt, a missing title or description (checks 1 and 3) | The same PageSpeed result, further down, in the "SEO" section | Every item marked as failed there, or "none failed" |
+| Which AI crawlers are blocked (check 3) | Their own address with /robots.txt on the end, such as example.com/robots.txt | All the text on that page, or "page not found" |
+| The exact page title (check 1) | The page itself, holding the mouse over the browser tab | The text that pops up |
+| Schema (check 5) | https://validator.schema.org/ with the page address | The types it lists, and any errors or warnings |
+| Site authority and estimated visits | https://ahrefs.com/website-authority-checker and https://ahrefs.com/traffic-checker | The numbers shown. These are estimates from a third party, so say so when you use them |
 
 ## Before you start
 
@@ -40,11 +54,37 @@ Ask these in one message. Skip any the owner has already answered.
 1. Your website address.
 2. What you sell, and where.
 3. The one page that should bring you the most bookings.
-4. Do you have Google Search Console? If yes, can you connect it or paste an export?
+4. Do you have Google Search Console? If yes, connect it or send the two exports from "Getting your Search Console data" below. If you are not sure what it is, say so.
 5. Are you paying for ads right now? On which platform, and roughly how much a month?
 6. Has the website been redesigned, moved or rebuilt in the last 18 months? When?
 
 Then fetch the homepage, the page from answer 3, one more page that sells something, one blog post if there is a blog, and `/robots.txt`.
+
+## Getting your Search Console data
+
+Search Console is Google's free tool that shows how people find a site on Google. Checks 6 and 7 need it, and checks 1 and 4 are better with it. Give the owner the steps that fit them, as written. Do not shorten them.
+
+**If it is connected to this chat:** use the connector and skip the exports.
+
+**If the owner has it but it is not connected, ask for two exports:**
+
+1. Go to https://search.google.com/search-console and pick your website.
+2. In the left menu, click "Performance". If "Search results" shows under it, click that.
+3. Click the date filter at the top and choose "Last 16 months". It may sit under "More".
+4. Click "Export" at the top right and choose any file type.
+5. In the left menu, click "Links". Under "Top linking sites", click "More", then "Export" at the top right.
+6. Attach both files to this chat. If that fails, send a screenshot of each screen.
+
+An export holds 1,000 rows at most. That is enough for this check-up.
+
+**If the owner does not have it:**
+
+1. Go to https://search.google.com/search-console and sign in with a Google account.
+2. Choose "URL prefix" and type the full website address.
+3. Follow the steps on screen to prove the site is yours. If Google Analytics is already on the site under the same Google account, that option is the quickest. Otherwise ask whoever built the website to do this step.
+4. Numbers take a few days to appear. Run checks 6 and 7 in four weeks, when there is enough to read.
+
+Carry on with the other checks in the meantime. Never hold up the whole check-up for Search Console.
 
 ## The ten checks
 
@@ -62,13 +102,13 @@ Check the three selling pages you fetched:
 
 For the words themselves, use the source order above. With Search Console, list the searches the page already shows for and check that the top ones appear in the title and main heading. With no data, suggest wording from what the page sells and where, and say it is a suggestion without numbers behind it.
 
-Passes when all three pages meet every point. Otherwise Fix, naming the page and the point.
+A point passes only when all three pages meet it. Otherwise it is a Fix that names the page.
 
 ### 2. The site is fast enough
 
 A slow first response makes crawlers give up and visitors leave.
 
-Ask the owner to test the main selling page on mobile at PageSpeed Insights and paste two numbers. Never estimate them.
+Ask the owner to test the main selling page on mobile at PageSpeed Insights and paste two numbers. Never estimate them. From the same result, ask for the failed items in the "SEO" section. They answer the first point of check 3 and show whether robots.txt is broken.
 
 - Time to First Byte: under 0.2 seconds.
 - Largest Contentful Paint: under 2.5 seconds.
@@ -84,7 +124,7 @@ Search engines and AI tools read the page. They do not click buttons to open hid
 - Prices, itineraries, inclusions and common questions are open text under headings. They are not inside click-to-open panels whose text is missing from the page source, and they are not inside images or PDFs.
 - Every tour, room or service the business sells has a page that is linked from somewhere on the site.
 
-Fix when any point fails. Name what is hidden and where to put it.
+For each point that fails, name what is hidden and where to put it. If you cannot see the robots tag or robots.txt, use the free checkers.
 
 ### 4. The site links to the pages that sell
 
@@ -106,7 +146,7 @@ Travellers and AI tools both need the facts before they choose.
 
 A sudden flood of junk links can cost a site Google's trust, and the owner often does not know it happened.
 
-Without a paid tool, use Search Console: Links, then "Top linking sites".
+Without a paid tool, use the Links export from "Getting your Search Console data".
 
 - The owner recognises most of the top linking sites, and they have something to do with travel, the local area or the business.
 - There has been no sudden jump in linking sites that the owner did nothing to earn.
@@ -121,10 +161,11 @@ Redesigns, moves to a new address and changes of host are the most common cause 
 
 In Search Console, open Performance and set the date range to 16 months. Mark the dates from question 6 on the clicks line. Use Search Console clicks for this, not website visits, because visits can be inflated by bots.
 
-- Passes when there is no clear fall that starts at a change date.
-- If there is one, check four things: old page addresses forward to the new ones, the main headings survived the redesign, no page was left on "noindex", and tracking still works.
+- There is no clear fall in clicks that starts at a change date.
 
-With no Search Console, mark this Could not check and tell the owner how to set it up. It is free.
+If there is a fall, check four things and report each one: old page addresses forward to the new ones, the main headings survived the redesign, no page was left on "noindex", and tracking still works.
+
+With no Search Console, mark this Could not check and give the owner the set-up steps from "Getting your Search Console data". It is free.
 
 ### 8. Ad money is tracked and lands on the right page
 
@@ -162,7 +203,10 @@ Use this layout every time.
 [Website] · checked [date]
 Data used: [Search Console / an SEO tool / free checkers / none]
 
-**[X] of [Y] checks passed. [Z] could not be checked.**
+**[X] of [Y] points passed. [Z] could not be checked yet.**
+
+## What is already working
+- [A passed point, quoting the site]
 
 ## Do these first
 1. [The problem, in one plain sentence]
@@ -171,19 +215,22 @@ Data used: [Search Console / an SEO tool / free checkers / none]
 3. ...
 
 ## All ten checks
-| # | Check | Result | What I found |
-|---|---|---|---|
+| # | Check | Points passed | Working | To fix |
+|---|---|---|---|---|
 
 ## To finish the check, send me
-- [Check]: [what to paste or where to click]
+- [Check]: [the checker link or Search Console step, and the one thing to send back]
 ```
 
 Rules for the report:
 
 - "Do these first" holds three fixes at most.
 - Order them like this: a failed ad check first, then anything that stops the site being read (checks 3, 2 and 7), then page wording and facts (checks 1, 5 and 4), then trust (checks 6, 9 and 10).
-- Y counts only the checks you could run. Checks that do not apply are left out of X and Y.
-- "What I found" quotes the site: the title itself, the missing fact, the page that fails.
+- Count points, not checks. Y is every point you could check. Z is every point marked Could not check. Points that do not apply are left out of all three.
+- "Points passed" reads like "3 of 5". When no point in a check could be checked, write "Not checked yet".
+- Never sum up a whole check as failed. A check with one Fix and four passes is "4 of 5".
+- "What is already working" holds three points at most, and only real passes. If nothing passed, leave the section out.
+- "Working" and "To fix" quote the site: the title itself, the missing fact, the page that fails.
 
 ## Going deeper
 
