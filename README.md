@@ -1,6 +1,6 @@
 # Travel marketing checks
 
-Four free checks for independent travel businesses, made by the Travel Tractions team. Each one works as a prompt in ChatGPT, Claude or Gemini, and as a skill in Claude.
+Five free checks for independent travel businesses, made by the Travel Tractions team. Each one works as a prompt in ChatGPT, Claude or Gemini, and as a skill in Claude.
 
 You need no paid tools. Each check tells you what is wrong, in plain words, and what to fix first.
 
@@ -9,6 +9,7 @@ You need no paid tools. Each check tells you what is wrong, in plain words, and 
 | Check | What it does | Start with it when |
 |---|---|---|
 | [Marketing check-up](travel-marketing-checkup/SKILL.md) | Ten checks across your whole website | You do not know where the problem is |
+| [Who is my customer](travel-customer-finder/SKILL.md) | Finds your best customer from your bookings, reviews and enquiries | You are not sure who you are marketing to |
 | [SEO and GEO page check](seo-geo-page-check/SKILL.md) | One page, checked in four stages | One page matters most and is not bringing bookings |
 | [Brand consistency check](brand-consistency-check/SKILL.md) | Your name, description and link on every profile | AI tools describe your business wrongly, or you have rebranded |
 | [Travel link grader](travel-link-grader/SKILL.md) | Grades any website from A++ to F | Someone offers you a link, or you want to pitch a site |
